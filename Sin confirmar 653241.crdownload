@@ -1,0 +1,2 @@
+# En _ocr_pdf, cambia el bucle para que solo tome la primera imagen
+imagenes = convert_from_path(ruta_pdf, dpi=200, first_page=1, last_page=1)
